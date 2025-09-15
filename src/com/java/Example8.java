@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 //AP series(Arithmetic progression)
 public class Example8 {
-	public static void main(String[] args) {
+	public static void main(String[] arg) {
 		Scanner sc= new Scanner(System.in);
 		System.out.println("Enter a,d,n");
 		int a= sc.nextInt();
